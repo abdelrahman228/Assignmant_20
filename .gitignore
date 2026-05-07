@@ -1,0 +1,5 @@
+node_modules
+.env.development
+.env.production
+src/config/c45-app-firebase-adminsdk-fbsvc-4b77d89d5c.json
+dist/config/c45-app-firebase-adminsdk-fbsvc-4b77d89d5c.json
